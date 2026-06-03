@@ -166,6 +166,16 @@
   .ll.active{color:var(--purple);background:var(--cream);border-color:var(--line)}
   .ll .flag{font-size:15px;line-height:1}
   [id]{scroll-margin-top:64px}
+  .author{display:flex;align-items:center;gap:14px;margin:0 0 26px}
+  .author img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:1px solid var(--line);box-shadow:var(--shadow)}
+  .author .nm{font-family:'Fraunces',serif;color:var(--purple);font-size:17px;line-height:1.2}
+  .author .nm small{display:block;font-family:'Inter',sans-serif;font-size:12.5px;color:var(--muted);font-weight:600;margin-top:2px}
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .quote{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px 26px;box-shadow:var(--shadow)}
+  .quote p{font-size:15px;color:var(--ink);font-style:italic;margin-bottom:12px;line-height:1.6}
+  .quote .by{font-style:normal;font-size:13px;color:var(--muted);margin:0}
+  .quote .by b{display:block;color:var(--purple);font-style:normal;font-weight:600;font-size:14px;margin-bottom:2px}
+  @media(max-width:760px){.quotes{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -186,6 +196,10 @@
     <h1>Need help with dog or cat breeding? Start here.</h1>
     <p class="lead">If you have a question about breeding, whelping or queening, newborn puppy and kitten care, fertility, lactation, or kennel and cattery management, this page will help you find the right kind of support for you.</p>
     <p class="signed">There is no single right path. Some people want to read and learn for free. Others want protocols, live teaching, or focused guidance. Pick whatever fits where you are today. <b>Dr Emmanuel Fontaine.</b></p>
+    <div class="author">
+      <img src="emmanuel-fontaine-breeder.jpg" alt="Dr Emmanuel Fontaine" width="64" height="64">
+      <span class="nm">Dr Emmanuel Fontaine<small>Veterinarian</small></span>
+    </div>
     <div class="hero-cta">
       <a class="btn btn-primary" href="#chooser">Help me choose <span class="arr">&rarr;</span></a>
       <a class="btn btn-outline" href="#options">See all the ways I can help</a>
@@ -306,8 +320,32 @@
   </div>
 </section>
 
+<!-- ===================== TESTIMONIALS ===================== -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto">
+      <span class="kicker">What others say</span>
+      <h2>Trusted by veterinarians and specialists</h2>
+    </div>
+    <div class="quotes">
+      <div class="quote">
+        <p>"He delivered outstanding presentations at my online cat breeder conferences. He has a remarkable talent for translating science into practical, real-world insights, invaluable for breeders and veterinarians alike."</p>
+        <p class="by"><b>Dr Petra Černá, PhD</b>Specialist in Feline Medicine</p>
+      </div>
+      <div class="quote">
+        <p>"He builds bridges between veterinary medicine and the breeding community. Through his blog he shares accessible, evidence-based insights that connect science with day-to-day breeding challenges."</p>
+        <p class="by"><b>Prof. Luisa Mateus</b>Faculty of Veterinary Medicine, University of Lisbon</p>
+      </div>
+      <div class="quote">
+        <p>"His expertise in small animal neonatology is second to none, and he shares it with energy, clarity, and genuine passion. I immediately put what I learn from him into practice."</p>
+        <p class="by"><b>Erin Runcan, DVM</b>Theriogenologist and dog breeder</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ===================== DECISION GUIDE ===================== -->
-<section id="guide" class="alt">
+<section id="guide">
   <div class="wrap">
     <div class="sec-head">
       <span class="kicker">Still deciding?</span>
@@ -340,7 +378,7 @@
 </section>
 
 <!-- ===================== BOUNDARIES ===================== -->
-<section>
+<section class="alt">
   <div class="wrap">
     <div class="boundary">
       <span class="kicker">Important boundaries</span>
@@ -361,6 +399,14 @@
       <a class="btn btn-primary" href="#chooser">Help me choose <span class="arr">&rarr;</span></a>
       <a class="btn btn-outline" href="#options">See all four options</a>
     </div>
+  </div>
+</section>
+
+<!-- ===================== VET CROSS-LINK ===================== -->
+<section style="border-top:1px solid var(--line);padding:30px 0">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between">
+    <p style="margin:0;font-size:15px;color:var(--muted);max-width:64ch"><b style="color:var(--purple)">Are you a veterinarian?</b> This page is for breeders. If you are a vet looking for specialist input on a reproduction or neonatal case, visit the vet-to-vet consulting page.</p>
+    <a class="btn btn-outline" href="vet-to-vet-reproduction-consulting.html">Vet-to-vet consulting <span class="arr">&rarr;</span></a>
   </div>
 </section>
 

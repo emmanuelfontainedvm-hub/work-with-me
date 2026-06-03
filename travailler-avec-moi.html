@@ -113,6 +113,16 @@
   .ll.active{color:var(--purple);background:var(--cream);border-color:var(--line)}
   .ll .flag{font-size:15px;line-height:1}
   [id]{scroll-margin-top:64px}
+  .author{display:flex;align-items:center;gap:14px;margin:0 0 26px}
+  .author img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:1px solid var(--line);box-shadow:var(--shadow)}
+  .author .nm{font-family:'Fraunces',serif;color:var(--purple);font-size:17px;line-height:1.2}
+  .author .nm small{display:block;font-family:'Inter',sans-serif;font-size:12.5px;color:var(--muted);font-weight:600;margin-top:2px}
+  .quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .quote{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px 26px;box-shadow:var(--shadow)}
+  .quote p{font-size:15px;color:var(--ink);font-style:italic;margin-bottom:12px;line-height:1.6}
+  .quote .by{font-style:normal;font-size:13px;color:var(--muted);margin:0}
+  .quote .by b{display:block;color:var(--purple);font-style:normal;font-weight:600;font-size:14px;margin-bottom:2px}
+  @media(max-width:760px){.quotes{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -132,6 +142,10 @@
     <h1>Besoin d'aide en élevage canin ou félin ? Commencez ici.</h1>
     <p class="lead">Si vous avez une question sur la reproduction, la mise bas de la chienne ou de la chatte, les soins aux chiots et chatons nouveau-nés, la fertilité, la lactation ou la gestion de votre élevage canin ou félin, cette page vous aidera à trouver le type d'accompagnement qui vous convient.</p>
     <p class="signed">Il n'existe pas un seul bon chemin. Certains veulent lire et apprendre gratuitement. D'autres veulent des protocoles, un enseignement en direct ou un accompagnement ciblé. Choisissez ce qui correspond à votre situation aujourd'hui. <b>Dr Emmanuel Fontaine.</b></p>
+    <div class="author">
+      <img src="emmanuel-fontaine-breeder.jpg" alt="Dr Emmanuel Fontaine" width="64" height="64">
+      <span class="nm">Dr Emmanuel Fontaine<small>Vétérinaire</small></span>
+    </div>
     <div class="hero-cta">
       <a class="btn btn-primary" href="#chooser">Aidez-moi à choisir <span class="arr">&rarr;</span></a>
       <a class="btn btn-outline" href="#options">Voir toutes les façons dont je peux vous aider</a>
@@ -227,6 +241,29 @@
   </div>
 </section>
 
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto">
+      <span class="kicker">Ils en parlent</span>
+      <h2>La confiance des vétérinaires et des spécialistes</h2>
+    </div>
+    <div class="quotes">
+      <div class="quote">
+        <p>"Il a présenté des interventions remarquables lors de mes conférences en ligne pour éleveurs de chats. Il a un talent rare pour traduire la science en conseils concrets et applicables, précieux pour les éleveurs comme pour les vétérinaires."</p>
+        <p class="by"><b>Dre Petra Černá, PhD</b>Spécialiste en médecine féline</p>
+      </div>
+      <div class="quote">
+        <p>"Il construit des ponts entre la médecine vétérinaire et la communauté des éleveurs. À travers son blog, il partage des informations accessibles et fondées sur la science, qui relient la recherche aux défis quotidiens de l'élevage."</p>
+        <p class="by"><b>Pr Luisa Mateus</b>Faculté de médecine vétérinaire, Université de Lisbonne</p>
+      </div>
+      <div class="quote">
+        <p>"Son expertise en néonatologie des carnivores domestiques est sans égale, et il la transmet avec énergie, clarté et une vraie passion. Je mets aussitôt en pratique ce que j'apprends avec lui."</p>
+        <p class="by"><b>Erin Runcan, DVM</b>Theriogénologue et éleveuse canine</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="guide" class="alt">
   <div class="wrap">
     <div class="sec-head">
@@ -243,7 +280,7 @@
   </div>
 </section>
 
-<section>
+<section class="alt">
   <div class="wrap">
     <div class="boundary">
       <span class="kicker">Limites importantes</span>
@@ -263,6 +300,13 @@
       <a class="btn btn-primary" href="#chooser">Aidez-moi à choisir <span class="arr">&rarr;</span></a>
       <a class="btn btn-outline" href="#options">Voir les quatre options</a>
     </div>
+  </div>
+</section>
+
+<section style="border-top:1px solid var(--line);padding:30px 0">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between">
+    <p style="margin:0;font-size:15px;color:var(--muted);max-width:64ch"><b style="color:var(--purple)">Vous êtes vétérinaire ?</b> Cette page s'adresse aux éleveurs. Si vous cherchez un avis spécialisé sur un cas de reproduction ou de néonatologie, consultez la page de consultation entre vétérinaires.</p>
+    <a class="btn btn-outline" href="consultation-veterinaire-reproduction.html">Consultation entre vétérinaires <span class="arr">&rarr;</span></a>
   </div>
 </section>
 

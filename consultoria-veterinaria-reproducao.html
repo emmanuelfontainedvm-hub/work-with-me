@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Consultoria veterinária em reprodução | Dr Emmanuel Fontaine</title>
+<meta name="description" content="Consultoria especializada para veterinários que conduzem casos de reprodução canina e felina: fertilidade, gestação, parto, cuidados neonatais e casos clínicos ligados à criação.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Consultoria veterinária em reprodução | Dr Emmanuel Fontaine">
+<meta property="og:description" content="Consultoria especializada para veterinários que conduzem casos de reprodução canina e felina: fertilidade, gestação, parto, cuidados neonatais e casos clínicos ligados à criação.">
+<meta property="og:url" content="https://learn.dremmanuelfontaine.com/consultoria-veterinaria-reproducao">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --purple:#382547;--purple-soft:#5a4470;--coral:#FF7F50;--coral-deep:#ef6a39;
+    --ink:#2b2333;--muted:#6c6577;--cream:#f7f4ef;--cream-deep:#f1ece3;--lav:#f3eef7;
+    --line:#e7e1d8;--line-strong:#d7cfc4;--white:#ffffff;
+    --shadow:0 1px 2px rgba(56,37,71,.04),0 10px 30px rgba(56,37,71,.05);
+    --shadow-lg:0 2px 4px rgba(56,37,71,.05),0 22px 54px rgba(56,37,71,.10);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.65;font-size:17px;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4{font-family:'Fraunces',Georgia,serif;color:var(--purple);font-weight:500;line-height:1.16;letter-spacing:-.01em}
+  p{margin:0 0 1em}
+  a{color:var(--coral-deep);text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 28px}
+  .kicker{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--purple-soft);display:block}
+
+  .btn{display:inline-flex;align-items:center;gap:.5em;font-family:'Inter',sans-serif;font-weight:600;font-size:15px;padding:14px 26px;border-radius:8px;border:1.5px solid transparent;transition:transform .15s ease,box-shadow .2s ease,background .2s ease,border-color .2s ease,color .2s ease;cursor:pointer;letter-spacing:.005em}
+  .btn-primary{background:var(--coral);color:#fff;box-shadow:0 8px 20px rgba(255,127,80,.26)}
+  .btn-primary:hover{background:var(--coral-deep);transform:translateY(-2px);box-shadow:0 12px 26px rgba(255,127,80,.34)}
+  .btn-outline{background:transparent;color:var(--purple);border-color:var(--line-strong)}
+  .btn-outline:hover{border-color:var(--purple);transform:translateY(-2px)}
+  .btn .arr{transition:transform .15s ease}
+  .btn:hover .arr{transform:translateX(3px)}
+
+  .topbar{border-bottom:1px solid var(--line)}
+  .topbar .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px;gap:12px}
+  .topbar .name{font-family:'Fraunces',serif;font-size:16px;color:var(--purple);font-weight:600;letter-spacing:.01em}
+  .topbar .aud{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--purple);background:var(--lav);border:1px solid #e3d8ee;padding:5px 12px;border-radius:6px}
+
+  .hero{padding:74px 0 56px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fff 0%,var(--cream) 100%)}
+  .hero .kicker{margin-bottom:20px}
+  .hero h1{font-size:clamp(32px,4.6vw,50px);max-width:20ch;margin-bottom:22px}
+  .hero .sub{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:66ch;margin-bottom:26px}
+  .cred{font-size:15px;color:var(--purple);max-width:70ch;background:#fff;border:1px solid var(--line);border-left:3px solid var(--coral);border-radius:8px;padding:16px 20px;margin-bottom:28px;box-shadow:var(--shadow)}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .trust{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:30px}
+  .trust span{font-size:13.5px;color:var(--purple);font-weight:600;display:inline-flex;align-items:center;gap:8px}
+  .trust span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--coral);display:inline-block}
+
+  section{padding:62px 0}
+  .alt{background:var(--cream)}
+  .sec-head{max-width:66ch;margin-bottom:32px}
+  .sec-head h2{font-size:clamp(25px,3.2vw,34px);margin:12px 0 12px}
+  .sec-head p{color:var(--muted);font-size:18px}
+
+  /* authority + value */
+  .auth-lead{font-size:18.5px;color:var(--purple);max-width:70ch;margin-bottom:6px}
+  .gains{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+  .gain{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px 24px;box-shadow:var(--shadow);border-top:3px solid var(--coral)}
+  .gain h3{font-size:18px;margin-bottom:8px}
+  .gain p{font-size:14.5px;color:var(--muted);margin:0}
+  .auth-row{display:flex;gap:32px;align-items:center;margin-top:6px}
+  .portrait{width:200px;height:auto;border-radius:14px;flex-shrink:0;box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+  .portrait-cap{font-size:13px;color:var(--muted);margin-top:10px;text-align:center}
+
+  /* testimonials */
+  .quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  .quote{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px 28px;box-shadow:var(--shadow);border-top:3px solid var(--purple-soft)}
+  .quote p{font-size:16px;color:var(--ink);font-style:italic;margin-bottom:14px;line-height:1.6}
+  .quote .by{font-style:normal;font-size:13.5px;color:var(--muted);margin:0}
+  .quote .by b{color:var(--purple);font-style:normal;font-weight:600;display:block;font-size:14.5px;margin-bottom:2px}
+
+  /* who this is for */
+  .lead-line{font-size:18.5px;color:var(--purple);max-width:68ch;margin-bottom:8px}
+  .needs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px 26px;margin-top:24px}
+  .needs div{position:relative;padding-left:24px;color:var(--ink);font-size:15.5px}
+  .needs div::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--coral)}
+  .audience-note{margin-top:26px;font-size:15px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 18px;border-left:3px solid var(--purple-soft)}
+
+  /* consulting area cards */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:0 0 24px;overflow:hidden;box-shadow:var(--shadow);transition:transform .16s ease,box-shadow .2s ease}
+  .card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+  .card .top{height:4px;background:var(--coral)}
+  .card h3{font-size:20px;margin:24px 26px 14px}
+  .card ul{margin:0 26px;padding:0;list-style:none}
+  .card li{position:relative;padding-left:20px;margin-bottom:7px;color:var(--ink);font-size:15px}
+  .card li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--purple-soft)}
+
+  /* how it works */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .step{background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px 24px;box-shadow:var(--shadow)}
+  .step .n{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:8px;border:1.5px solid var(--coral);color:var(--purple);font-family:'Fraunces',serif;font-size:19px;font-weight:600;margin-bottom:14px}
+  .step h3{font-size:17.5px;margin-bottom:8px}
+  .step p{font-size:14.5px;color:var(--muted);margin:0}
+
+  /* boxes */
+  .box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:30px 34px;box-shadow:var(--shadow)}
+  .box.courtesy{background:var(--cream);border-left:4px solid var(--purple-soft)}
+  .box.legal{border-top:4px solid var(--coral)}
+  .box h2{font-size:24px;margin:8px 0 12px}
+
+  /* formats */
+  .formats{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .fmt{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px 24px;box-shadow:var(--shadow)}
+  .fmt h3{font-size:18px;margin-bottom:6px}
+  .fmt p{font-size:14.5px;color:var(--muted);margin:0}
+
+  /* pricing */
+  .pricing{background:#fff;border:1px solid var(--line);border-radius:12px;padding:30px 34px;text-align:center;box-shadow:var(--shadow);max-width:820px;margin:0 auto}
+  .pricing p{font-size:17px;color:var(--purple);margin:0 0 .6em}
+  .pricing p.small{font-size:15px;color:var(--muted);margin:0}
+
+  /* faq */
+  .faq{max-width:840px;margin:0 auto;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{cursor:pointer;list-style:none;padding:18px 4px;font-weight:600;color:var(--purple);font-size:17px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";color:var(--coral);font-size:24px;font-weight:400;line-height:1}
+  .faq details[open] summary::after{content:"\2013"}
+  .faq .a{padding:0 4px 20px;color:var(--ink);font-size:15.5px;max-width:74ch}
+
+  /* cross link */
+  .crosslink{border-top:1px solid var(--line)}
+  .crosslink .wrap{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between;padding-top:30px;padding-bottom:30px}
+  .crosslink p{margin:0;font-size:15px;color:var(--muted);max-width:64ch}
+  .crosslink b{color:var(--purple)}
+
+  /* final cta */
+  .final{background:linear-gradient(180deg,#fff,var(--cream));text-align:center}
+  .final h2{font-size:clamp(25px,3.2vw,33px);max-width:24ch;margin:0 auto 14px}
+  .final p{color:var(--muted);max-width:62ch;margin:0 auto 26px;font-size:17.5px}
+
+  footer{padding:38px 0 54px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+
+  .langbar{background:#fff;border-bottom:1px solid var(--line)}
+  .langwrap{max-width:1100px;margin:0 auto;padding:9px 28px;display:flex;justify-content:flex-end;gap:8px;align-items:center}
+  .ll{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--muted);padding:6px 12px;border-radius:8px;border:1px solid transparent;transition:color .15s ease,background .15s ease,border-color .15s ease}
+  .ll:hover{color:var(--purple);border-color:var(--line)}
+  .ll.active{color:var(--purple);background:var(--cream);border-color:var(--line)}
+  .ll .flag{font-size:15px;line-height:1}
+  [id]{scroll-margin-top:24px}
+
+  @media(max-width:860px){.needs,.gains{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:1fr 1fr}}
+  @media(max-width:680px){
+    body{font-size:16px}section{padding:46px 0}.hero{padding:52px 0 40px}
+    .needs,.gains{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.formats{grid-template-columns:1fr}
+    .box{padding:24px 22px}.pricing{padding:24px 22px}
+  }
+</style>
+</head>
+<body>
+
+<nav class="langbar" aria-label="Language selector">
+  <div class="langwrap">
+    <a class="ll" href="vet-to-vet-reproduction-consulting.html"><span class="flag">🇬🇧</span> EN</a>
+    <a class="ll" href="consultation-veterinaire-reproduction.html"><span class="flag">🇫🇷</span> FR</a>
+    <a class="ll" href="consultoria-veterinaria-reproduccion.html"><span class="flag">🇲🇽</span> ES</a>
+    <a class="ll active" href="consultoria-veterinaria-reproducao.html" aria-current="page"><span class="flag">🇧🇷</span> PT</a>
+  </div>
+</nav>
+
+<!-- letterhead -->
+<div class="topbar">
+  <div class="wrap">
+    <span class="name">Dr Emmanuel Fontaine</span>
+    <span class="aud">Para veterinários</span>
+  </div>
+</div>
+
+<!-- hero -->
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker">Consultoria entre veterinários em reprodução</span>
+    <h1>Apoio especializado em reprodução para veterinários que conduzem casos caninos e felinos.</h1>
+    <p class="sub">Consultoria entre colegas para veterinários que buscam uma opinião especializada em reprodução de cães e gatos: fertilidade, gestação, parto, cuidados neonatais, lactação e casos clínicos ligados à criação.</p>
+    <p class="cred">O Dr Emmanuel Fontaine, DVM, MSc, PhD, Diplomado ECAR, tem quase 20 anos de experiência em reprodução de pequenos animais, neonatologia, formação de criadores e manejo reprodutivo de canis e gatis.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="mailto:emmanuel@dremmanuelfontaine.com?subject=Consulta%20de%20consultoria%20veterin%C3%A1ria%20em%20reprodu%C3%A7%C3%A3o&body=Pa%C3%ADs%20%2F%20jurisdi%C3%A7%C3%A3o%20de%20licen%C3%A7a%3A%0D%0AEsp%C3%A9cie%20(canina%20ou%20felina)%3A%0D%0ATema%20do%20caso%3A%0D%0AUrg%C3%AAncia%3A%0D%0ATipo%20de%20apoio%20necess%C3%A1rio%20(parecer%20escrito%2C%20chamada%2C%20revis%C3%A3o%20de%20caso%20ou%20protocolo%2C%20treinamento%20de%20equipe%2C%20assessoria)%3A%0D%0AResumo%20breve%3A%0D%0A">Solicitar uma consultoria entre veterinários <span class="arr">&rarr;</span></a>
+      <a class="btn btn-outline" href="#covers">Veja o que este serviço cobre</a>
+    </div>
+    <div class="trust">
+      <span>Especialista certificado em reprodução animal (Diplomado, ECAR)</span>
+      <span>Quase 20 anos em reprodução e neonatologia de pequenos animais</span>
+      <span>Cães e gatos</span>
+      <span>Atende em inglês e francês</span>
+    </div>
+  </div>
+</header>
+
+<!-- why veterinarians consult me (authority + value) -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Por que os veterinários me consultam</span>
+      <h2>Um interlocutor especializado para casos reprodutivos de alto risco</h2>
+    </div>
+    <div class="auth-row">
+      <div>
+        <img class="portrait" src="dr-emmanuel-fontaine.jpg" alt="Dr Emmanuel Fontaine, DVM, Diplomate ECAR" width="200">
+      </div>
+      <p class="auth-lead">A reprodução e a neonatologia ficam no limite da prática geral. Os casos são urgentes, as margens são pequenas e o criador observa de perto. Sou especialista certificado em reprodução animal (Diplomado do Colégio Europeu de Reprodução Animal), com quase duas décadas dedicadas a este trabalho em cães e gatos, e apoio os veterinários responsáveis que querem analisar um caso com um especialista.</p>
+    </div>
+    <div class="gains">
+      <div class="gain">
+        <h3>Segurança nas decisões difíceis</h3>
+        <p>Analise o momento da ovulação, o planejamento de uma cesariana, a triagem de uma distocia ou um neonato em declínio com um especialista antes de escolher o caminho.</p>
+      </div>
+      <div class="gain">
+        <h3>Mantenha o caso na sua clínica</h3>
+        <p>Obtenha uma opinião especializada sem encaminhar o caso. Você continua sendo o veterinário responsável e mantém a relação com o cliente.</p>
+      </div>
+      <div class="gain">
+        <h3>Conversas mais sólidas com os criadores</h3>
+        <p>Raciocínio claro e protocolos que você pode levar a criadores exigentes com autoridade e calma.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- what colleagues say -->
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">O que dizem os colegas</span>
+      <h2>Recomendado por veterinários e especialistas</h2>
+    </div>
+    <div class="quotes">
+      <div class="quote">
+        <p>"Um cientista, educador e palestrante internacional excepcional em reprodução de pequenos animais. Ele transforma temas complexos em orientações claras e aplicáveis para veterinários, estudantes e criadores. Eu o recomendo sem reservas."</p>
+        <p class="by"><b>Prof. Wojciech Niżański</b>Chefe do Departamento de Reprodução, Universidade de Wrocław; ex-presidente da Sociedade Europeia Veterinária de Reprodução de Pequenos Animais</p>
+      </div>
+      <div class="quote">
+        <p>"Minha mais alta recomendação ao Dr. Fontaine como especialista em reprodução e neonatologia felina e canina. Ele tem um talento notável para traduzir a ciência em ideias práticas e aplicáveis, valiosas tanto para criadores quanto para veterinários."</p>
+        <p class="by"><b>Dr. Petra Černá, PhD, DACVIM, Dipl. ECVIM-CA</b>Especialista reconhecida em medicina felina (RCVS)</p>
+      </div>
+      <div class="quote">
+        <p>"Sua experiência em neonatologia de pequenos animais é incomparável, e o que se destaca é a forma como ele a compartilha: com energia, clareza e verdadeira paixão. Coloco em prática na hora o que aprendo com ele."</p>
+        <p class="by"><b>Erin Runcan, DVM, DACT</b>Professora de teriogenologia clínica</p>
+      </div>
+      <div class="quote">
+        <p>"Um dos maiores especialistas do mundo em reprodução de cães e gatos. Sua experiência clínica e sua capacidade de ensino são extraordinárias: sempre atualizado, claro e inspirador."</p>
+        <p class="by"><b>Prof. Marcelo Rezende Luz</b>Professor associado de Reprodução Animal; ex-presidente do Colégio Brasileiro de Reprodução Animal</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- who this is for -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Para quem é</span>
+      <h2>Feito para veterinários licenciados</h2>
+    </div>
+    <p class="lead-line">Este serviço foi pensado para veterinários licenciados que desejam uma opinião especializada sem deixar de ser o veterinário responsável pelo caso. Ele apoia clínicos que atuam em:</p>
+    <div class="needs">
+      <div>Casos de reprodução canina ou felina</div>
+      <div>Investigações de fertilidade</div>
+      <div>Manejo reprodutivo</div>
+      <div>Dúvidas sobre o momento da ovulação</div>
+      <div>Acompanhamento da gestação</div>
+      <div>Modelos de decisão para a cesariana</div>
+      <div>Discussões de triagem em distocia</div>
+      <div>Dúvidas sobre cuidados neonatais</div>
+      <div>Problemas de lactação</div>
+      <div>Comunicação clínica com criadores</div>
+      <div>Protocolos reprodutivos de canis ou gatis</div>
+      <div>Formação da equipe em reprodução e neonatologia</div>
+    </div>
+    <p class="audience-note">Esta página é para veterinários. Se você é criador, encontrará recursos educativos na página de apoio a criadores indicada no final.</p>
+  </div>
+</section>
+
+<!-- what I can help with -->
+<section id="covers" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Em que posso ajudar</span>
+      <h2>Áreas de consultoria</h2>
+      <p>Opinião especializada em todo o percurso reprodutivo e neonatal, tanto em cães quanto em gatos.</p>
+    </div>
+    <div class="cards">
+      <article class="card"><div class="top"></div>
+        <h3>Reprodução e fertilidade</h3>
+        <ul>
+          <li>Momento da ovulação</li>
+          <li>Manejo do ciclo</li>
+          <li>Momento da cobertura</li>
+          <li>Investigações de infertilidade</li>
+          <li>Avaliações reprodutivas de macho e fêmea</li>
+          <li>Revisão de protocolos reprodutivos</li>
+        </ul>
+      </article>
+      <article class="card"><div class="top"></div>
+        <h3>Gestação e parto</h3>
+        <ul>
+          <li>Modelos de acompanhamento da gestação</li>
+          <li>Discussão de gestações de alto risco</li>
+          <li>Modelos de planejamento da cesariana</li>
+          <li>Tomada de decisão em distocia</li>
+          <li>Comunicação com o criador em torno do parto</li>
+        </ul>
+      </article>
+      <article class="card"><div class="top"></div>
+        <h3>Cuidados neonatais e pediátricos</h3>
+        <ul>
+          <li>Cuidados de filhotes de cães e gatos recém-nascidos</li>
+          <li>Discussão da investigação do filhote em declínio</li>
+          <li>Dúvidas sobre colostro e imunidade passiva</li>
+          <li>Acompanhamento do crescimento</li>
+          <li>Protocolos neonatais</li>
+          <li>Lactação e cuidados maternos</li>
+        </ul>
+      </article>
+      <article class="card"><div class="top"></div>
+        <h3>Manejo reprodutivo de canis e gatis</h3>
+        <ul>
+          <li>Protocolos de saúde reprodutiva</li>
+          <li>Discussões sobre surtos e prevenção</li>
+          <li>Apoio à formação de criadores</li>
+          <li>Profilaxia sanitária e sistemas de manejo</li>
+          <li>Revisão de protocolos para instalações de criação</li>
+        </ul>
+      </article>
+      <article class="card"><div class="top"></div>
+        <h3>Treinamento de clínica e equipe</h3>
+        <ul>
+          <li>Formação da equipe</li>
+          <li>Protocolos da clínica</li>
+          <li>Sessões de treinamento em reprodução e neonatologia</li>
+          <li>Sessões de educação continuada</li>
+          <li>Treinamento em comunicação com criadores</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- how it works -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Como funciona</span>
+      <h2>Um processo claro e profissional</h2>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <span class="n">1</span>
+        <h3>Envie sua solicitação</h3>
+        <p>Envie um breve resumo do caso ou tema, seu país e jurisdição, a espécie, a urgência e o tipo de apoio que você precisa.</p>
+      </div>
+      <div class="step">
+        <span class="n">2</span>
+        <h3>Confirmação do escopo</h3>
+        <p>Confirmo se o formato é o adequado e esclareço o escopo da consulta antes de qualquer honorário.</p>
+      </div>
+      <div class="step">
+        <span class="n">3</span>
+        <h3>Consultoria formal</h3>
+        <p>O apoio pode ser um parecer escrito, uma chamada focada, uma revisão de caso mais ampla, uma revisão de protocolo ou uma sessão de treinamento de equipe.</p>
+      </div>
+      <div class="step">
+        <span class="n">4</span>
+        <h3>Você continua sendo o veterinário responsável</h3>
+        <p>Você continua responsável pela relação veterinário-cliente-paciente, pelo diagnóstico, pelas decisões de tratamento, pelas prescrições, pelos registros médicos, pela comunicação com o cliente e pelo acompanhamento.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- professional courtesy boundary -->
+<section class="alt">
+  <div class="wrap">
+    <div class="box courtesy">
+      <span class="kicker">Cortesia profissional</span>
+      <h2>Perguntas rápidas e consultoria formal</h2>
+      <p>Tenho sempre prazer em indicar aos colegas recursos educativos gerais quando possível. Para uma opinião sobre um caso específico, a revisão de um protocolo ou uma discussão clínica detalhada, ofereço consultoria formal entre veterinários.</p>
+      <p style="margin-bottom:0">Se a pergunta exige analisar um caso específico, discutir decisões clínicas, analisar um protocolo ou dar recomendações detalhadas, ela pertence a um formato de consultoria formal.</p>
+    </div>
+  </div>
+</section>
+
+<!-- consulting formats -->
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Formatos de consultoria</span>
+      <h2>Adaptados à solicitação</h2>
+      <p>Cada consulta é entregue no formato que melhor se ajusta à pergunta e à sua complexidade.</p>
+    </div>
+    <div class="formats">
+      <div class="fmt"><h3>Parecer escrito focado</h3><p>Para uma pergunta, um protocolo ou um detalhe de caso específico que pode ser tratado por escrito.</p></div>
+      <div class="fmt"><h3>Chamada entre veterinários</h3><p>Para uma discussão clínica focada com o veterinário responsável.</p></div>
+      <div class="fmt"><h3>Revisão de caso complexo ou de protocolo</h3><p>Para situações mais detalhadas envolvendo fertilidade, gestação, cuidados neonatais, protocolos de canis ou gatis, ou problemas recorrentes.</p></div>
+      <div class="fmt"><h3>Treinamento de clínica ou equipe</h3><p>Para clínicas que desejam formação estruturada em reprodução canina e felina, cuidados neonatais, comunicação com criadores ou implementação de protocolos.</p></div>
+      <div class="fmt" style="grid-column:1 / -1"><h3>Assessoria sob medida</h3><p>Para organizações, clínicas ou parceiros profissionais que precisam de um apoio especializado mais contínuo.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- pricing language -->
+<section class="alt">
+  <div class="wrap">
+    <div class="pricing">
+      <span class="kicker" style="margin-bottom:12px">Honorários</span>
+      <p>A consultoria entre veterinários é um serviço profissional pago. Os honorários são informados após a confirmação do escopo, do formato, da urgência e da jurisdição da solicitação.</p>
+      <p class="small">Isso permite ajustar cada solicitação ao nível de apoio adequado: um parecer escrito focado, uma discussão de caso, uma revisão de protocolo ou uma sessão de treinamento.</p>
+    </div>
+  </div>
+</section>
+
+<!-- faq -->
+<section>
+  <div class="wrap">
+    <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto">
+      <span class="kicker">Perguntas frequentes</span>
+      <h2>Antes de entrar em contato</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Você assume o meu caso?</summary>
+        <div class="a">Não. Você continua sendo o veterinário responsável o tempo todo. Eu forneço opinião especializada e raciocínio clínico. Você mantém a relação veterinário-cliente-paciente, o diagnóstico, as decisões de tratamento, as prescrições e o registro médico.</div>
+      </details>
+      <details>
+        <summary>Você pode atender entre países?</summary>
+        <div class="a">Forneço uma opinião especializada e educativa a você como colega. Você aplica essa opinião dentro da sua própria jurisdição, sob sua licença e suas normas. Ao entrar em contato, inclua seu país e sua jurisdição de licença para que eu possa confirmar o escopo adequado.</div>
+      </details>
+      <details>
+        <summary>Você falará diretamente com o meu cliente?</summary>
+        <div class="a">Não. Eu apoio você, o veterinário. A comunicação com o cliente continua sendo sua. Quando ajudar, posso lhe fornecer uma linguagem clara e protocolos para usar nas suas conversas com os criadores.</div>
+      </details>
+      <details>
+        <summary>Este é um serviço de emergência?</summary>
+        <div class="a">Não. É uma consultoria especializada agendada. Se um paciente precisar de atendimento urgente, siga os procedimentos de emergência adequados na sua jurisdição.</div>
+      </details>
+      <details>
+        <summary>Quanto custa?</summary>
+        <div class="a">Os honorários dependem do escopo, do formato, da urgência e da jurisdição da solicitação, e são informados após a confirmação do formato adequado. Cada solicitação é ajustada ao nível de apoio apropriado, em vez de uma tarifa única.</div>
+      </details>
+      <details>
+        <summary>E se for apenas uma pergunta rápida?</summary>
+        <div class="a">Tenho prazer em indicar aos colegas recursos educativos gerais quando posso. Tudo o que exige analisar um caso específico, discutir decisões clínicas ou analisar um protocolo pertence a uma consulta formal.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- important professional boundary -->
+<section class="alt">
+  <div class="wrap">
+    <div class="box legal">
+      <span class="kicker">Limite profissional importante</span>
+      <h2>Escopo e responsabilidade</h2>
+      <p>Este serviço destina-se a veterinários licenciados. O veterinário responsável continua responsável pela relação veterinário-cliente-paciente, pelo diagnóstico, pelas decisões de tratamento, pelas prescrições, pelos registros médicos, pela comunicação com o cliente, pelo acompanhamento e pelo cumprimento das normas locais.</p>
+      <p style="margin-bottom:0">Este serviço não é um serviço de emergência. Se um paciente precisar de atendimento urgente, o veterinário responsável deve seguir os procedimentos de emergência adequados na sua jurisdição.</p>
+    </div>
+  </div>
+</section>
+
+<!-- final cta -->
+<section class="final">
+  <div class="wrap">
+    <h2>Precisa de uma opinião especializada sobre um caso de reprodução ou neonatologia?</h2>
+    <p>Escreva para mim informando seu país, sua jurisdição de licença, a espécie, o tema do caso, a urgência e o tipo de apoio que procura. Confirmarei se a consultoria entre veterinários é o formato adequado e indicarei os próximos passos. O botão abaixo abre um e-mail já estruturado com esses campos.</p>
+    <a class="btn btn-primary" href="mailto:emmanuel@dremmanuelfontaine.com?subject=Consulta%20de%20consultoria%20veterin%C3%A1ria%20em%20reprodu%C3%A7%C3%A3o&body=Pa%C3%ADs%20%2F%20jurisdi%C3%A7%C3%A3o%20de%20licen%C3%A7a%3A%0D%0AEsp%C3%A9cie%20(canina%20ou%20felina)%3A%0D%0ATema%20do%20caso%3A%0D%0AUrg%C3%AAncia%3A%0D%0ATipo%20de%20apoio%20necess%C3%A1rio%20(parecer%20escrito%2C%20chamada%2C%20revis%C3%A3o%20de%20caso%20ou%20protocolo%2C%20treinamento%20de%20equipe%2C%20assessoria)%3A%0D%0AResumo%20breve%3A%0D%0A">Solicitar uma consultoria entre veterinários <span class="arr">&rarr;</span></a>
+  </div>
+</section>
+
+<!-- cross link to breeder page -->
+<section class="crosslink" style="padding:0">
+  <div class="wrap">
+    <p><b>Você é criador?</b> Esta página é para veterinários. Se você procura recursos educativos, protocolos, Breedwise, o Cofre ou formação privada para criadores, visite a página de apoio a criadores.</p>
+    <a class="btn btn-outline" href="trabalhe-comigo.html">Opções para criadores <span class="arr">&rarr;</span></a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Dr Emmanuel Fontaine &middot; dremmanuelfontaine.com</span>
+    <span>Para veterinários licenciados. Não é um serviço de emergência. O veterinário responsável continua responsável pelo caso.</span>
+  </div>
+</footer>
+
+</body>
+</html>
